@@ -1,0 +1,111 @@
+/*===*/
+body {
+    margin: 0; /*retira margem do navegador*/
+    font-family: Arial, sans-serif;
+}
+
+
+/*============CABECALHO===============*/
+.cabecalhoPrincipal{
+    background-color: #16051f;
+    color: white;
+    padding: 15px 25px;
+    font-family: 20px;
+
+    display: flex;
+    justify-content: space-between; 
+    /*cola o primeiro item no início e o último no fim,
+     dividindo o espaço restante igualmente entre os itens do meio*/
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    font-family: Times, sans-serif;
+}
+
+.cabecalhoPrincipal h1{
+    font-size: 38px;
+    margin: 0;
+}
+
+
+
+
+
+
+
+/*============MENU NAVEGACAO===============*/
+.menuNavegacao ul {
+    list-style: none; /*tira as bolinhas*/
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    flex-wrap: wrap; /*menu desce em telas menores*/
+    gap: 50px;
+}
+
+.menuNavegacao a {
+    color: white;
+    text-decoration: none; /* remove o sublinhado */
+    font-size: 16px;
+    font-weight: 700; /* 700 para negrito */
+    padding: 8px 14px; /*espaço entre o texto e a borda do link para aparecer no hover*/
+    border-radius: 6px; /*arredonda os cantos do hover */
+}
+
+.menuNavegacao a:hover {
+    background-color: #7020b8;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*============BANNER===============*/
+.banner {
+    background: radial-gradient(circle, #7020b8, #16051f);
+    color: white;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    
+
+.tituloBanner {
+    text-align: center;
+    font-size: 30px;
+    
+}
+
+.produtos {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    text-align: center;
+}
+
+.produtos article h2{
+    font-size: 28px;
+}
+
+.produtos article p{
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.produtos img{
+    width: 500px; /*largura das imagens do banner*/
+}
+
+
+
