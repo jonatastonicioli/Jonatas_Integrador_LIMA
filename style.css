@@ -79,12 +79,19 @@ body {
     flex-direction: column;
     gap: 15px;
 
+<<<<<<< HEAD
 }
+=======
+    
+>>>>>>> 1e054a9ed6fafe17cbac164c71bc319dec584cc5
 
 .tituloBanner {
     text-align: center;
     font-size: 30px;
+<<<<<<< HEAD
     margin: 0;
+=======
+>>>>>>> 1e054a9ed6fafe17cbac164c71bc319dec584cc5
     
 }
 
@@ -105,6 +112,7 @@ body {
 }
 
 .produtos img{
+<<<<<<< HEAD
     width: 400px; /*largura das imagens do banner*/
     
 }
@@ -130,3 +138,10 @@ body {
 }
 
 
+=======
+    width: 500px; /*largura das imagens do banner*/
+}
+
+
+
+>>>>>>> 1e054a9ed6fafe17cbac164c71bc319dec584cc5
