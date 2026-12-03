@@ -28,12 +28,6 @@ body {
     margin: 0;
 }
 
-
-
-
-
-
-
 /*============MENU NAVEGACAO===============*/
 .menuNavegacao ul {
     list-style: none; /*tira as bolinhas*/
@@ -58,40 +52,20 @@ body {
     background-color: #7020b8;
 }
 
-
-
-
-
-
-
-
-
-
-
-
 /*============BANNER===============*/
 .banner {
     background: radial-gradient(circle, #7020b8, #16051f);
     color: white;
     padding: 25px;
 
-    display: flex;
-    flex-direction: column;
     gap: 15px;
 
-<<<<<<< HEAD
 }
-=======
-    
->>>>>>> 1e054a9ed6fafe17cbac164c71bc319dec584cc5
 
 .tituloBanner {
     text-align: center;
     font-size: 30px;
-<<<<<<< HEAD
     margin: 0;
-=======
->>>>>>> 1e054a9ed6fafe17cbac164c71bc319dec584cc5
     
 }
 
@@ -112,8 +86,7 @@ body {
 }
 
 .produtos img{
-<<<<<<< HEAD
-    width: 400px; /*largura das imagens do banner*/
+    width: 500px; /*largura das imagens do banner*/
     
 }
 
@@ -130,18 +103,64 @@ body {
 
     display: grid; /*tranforma as lis em uma grade*/
     grid-template-columns: repeat(4, 1fr);
-    gap: 25px;
+    gap: 80px;
 }
 
 .beneficios li {
     display: flex;
 }
 
-
-=======
-    width: 500px; /*largura das imagens do banner*/
+.beneficios strong{
+    
+    display: block;/*faz o proximo elemento começar em uma nova linha*/
+    font-size: 16px;
+    color: #000000;
+}
+.beneficios span {
+    font-size: 14px;
+    color: #555555;
+}
+/*========Melhores Produtos================*/
+.melhoresProdutos {
+    max-width: 1400px;
+    margin: 0 auto; /*centraliza os produtos*/
+    padding: 40px 25px;
+    
+}
+.melhoresProdutos h1{
+    font-size: 40px;
+    margin-left: 40px;
 }
 
 
+.listaMelhoresProdutos{
+    display: grid;
+    list-style: none;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
 
->>>>>>> 1e054a9ed6fafe17cbac164c71bc319dec584cc5
+.etiquetaDesconto{
+    padding: 5px 10px;
+    background: radial-gradient(circle, #7020b8, #16051f);
+    color: white;
+    font-size: 13px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 3px;
+    
+}
+
+.cardProduto{
+    padding: 0 16px 16px;
+    border: 1px solid #dddddd;
+    border-radius: 14px;
+}
+
+.cardProduto img {
+    width: 100%; /*a imagem ocupara 100% da largura do section */
+    aspect-ratio: 1 / 1; /*define a altura a partir da largura, formando o quadrado. */
+    object-fit: contain; /*a foto aparece inteira sem cortar */
+}
+
+

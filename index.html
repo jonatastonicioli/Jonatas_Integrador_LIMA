@@ -1,121 +1,284 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Integrador</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <header class ="cabecalhoPrincipal">
+    <header class="cabecalhoPrincipal">
         <h1>
             JonPrints
         </h1>
-        <nav class = "menuNavegacao"> 
+        <nav class="menuNavegacao">
             <ul>
                 <li>
                     <a href="index.html">
-                        Início                           
+                        Início
                     </a>
                 </li>
                 <li>
-                    <a href=#produtos> 
+                    <a href=#produtos>
                         <!-- aponta para o id produtos -->
                         Produtos
                     </a>
                 </li>
             </ul>
-        </nav>    
+        </nav>
     </header>
 
     <main>
-<section class="banner">
-    <div class="tituloBanner">
-        <h2>Aproveite as promoções e abasteça sua criatividade</h2>
-    </div>
+        <section class="banner">
+            <div class="tituloBanner">
+                <h2>Aproveite as promoções e abasteça sua criatividade</h2>
+            </div>
 
-    <div class="produtos">
-        <article>
-            <h2>PETG-HF</h2>
-            <p>R$69,90</p>
-            <figure>
-                <img src="assets/filamentoVermelho.png" alt="Filamento vermelho">
-            </figure>
-        </article>
+            <div class="produtos">
+                <article>
+                    <h2>PETG-HF</h2>
+                    <p>R$69,90</p>
+                    <figure>
+                        <img src="assets/filamentoVermelho.png" alt="Filamento vermelho">
+                    </figure>
+                </article>
 
-        <article>
-            <h2>VELVET</h2>
-            <p>R$69,90</p>
-            <figure>
-                <img src="assets/filamentoBranco.png" alt="Filamento branco">
-            </figure>
-        </article>
+                <article>
+                    <h2>VELVET</h2>
+                    <p>R$69,90</p>
+                    <figure>
+                        <img src="assets/filamentoBranco.png" alt="Filamento branco">
+                    </figure>
+                </article>
 
-        <article>
-            <h2>VSILK</h2>
-            <p>R$69,90</p>
-            <figure>
-                <img src="assets/filamentoAmarelo.png" alt="Filamento amarelo">
-            </figure>
-        </article>
-    </div>
-</section>
+                <article>
+                    <h2>VSILK</h2>
+                    <p>R$69,90</p>
+                    <figure>
+                        <img src="assets/filamentoAmarelo.png" alt="Filamento amarelo">
+                    </figure>
+                </article>
+            </div>
+        </section>
 
-<<<<<<< HEAD
-<section class ="beneficios">
-        <ul>
-            <li>
-                <figure>
-                    <img src="assets/seguranca.png" alt="Icone Seguranca" width="50" height="50">            
-                </figure>
-                <p>
-                    <strong>
-                        Segurança
-                    </strong>
-                    Seus dados protegidos
-                </p>             
-            </li>
-              <li>
-                <figure>
-                    <img src="assets/seguranca.png" alt="Icone Seguranca" width="50" height="50">            
-                </figure>
-                <p>
-                    <strong>
-                        Segurança
-                    </strong>
-                    Seus dados protegidos
-                </p>             
-            </li>
-               <li>
-                <figure>
-                    <img src="assets/seguranca.png" alt="Icone Seguranca" width="50" height="50">            
-                </figure>
-                <p>
-                    <strong>
-                        Segurança
-                    </strong>
-                    Seus dados protegidos
-                </p>             
-            </li>
-              <li>
-                <figure>
-                    <img src="assets/seguranca.png" alt="Icone Seguranca" width="50" height="50">            
-                </figure>
-                <p>
-                    <strong>
-                        Segurança
-                    </strong>
-                    Seus dados protegidos
-                </p>             
-            </li>           
-            
-        </ul>
-        
-</section>
+        <section class="beneficios">
+            <ul>
+                <li>
+                    <figure>
+                        <img src="assets/seguranca.png" alt="Icone Seguranca" width="50" height="50">
+                    </figure>
+                    <p>
+                        <strong>
+                            Segurança
+                        </strong>
+                        <span>
+                            Seus dados protegidos
+                        </span>
+                    </p>
+                </li>
+                <li>
+                    <figure>
+                        <img src="assets/cartao.png" alt="Icone Seguranca" width="50" height="50">
+                    </figure>
+                    <p>
+                        <strong>
+                            Pague com Cartão
+                        </strong>
+                        <span>
+                            Até 8x s/juros
+                        </span>
+                    </p>
+                </li>
+                <li>
+                    <figure>
+                        <img src="assets/desconto.png" alt="Icone Seguranca" width="50" height="50">
+                    </figure>
+                    <p>
+                        <strong>
+                            Desconto
+                        </strong>
+                        <span>
+                            Em pagamentos a vista
+                        </span>
+                    </p>
+                </li>
+                <li>
+                    <figure>
+                        <img src="assets/garantia.png" alt="Icone Seguranca" width="50" height="50">
+                    </figure>
+                    <p>
+                        <strong>
+                            Compra Garantida
+                        </strong>
+                        <span>
+                            Trocas e devoluções em 7 dias
+                        </span>
+                    </p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="melhoresProdutos">
+            <h1>
+                Nossos Melhores Produtos
+            </h1>
+            <ul class="listaMelhoresProdutos">
+                <li>
+                    <article class="cardProduto">
+                        <p class = "etiquetaDesconto">
+                            <strong>
+                                7%
+                            </strong>
+                            DE DESCONTO
+                        </p>
+                        <img src="assets/melhorProdutoFilamentoBranco.webp" alt="Filamento Branco">
+                        <h2>
+                            Filamento Velvet Branco - 1Kg
+                        </h2>
+                        <p class=precoPix>
+                            <strong>
+                                R$69,90
+                            </strong>
+                            <small> <!-- texto em um tamanho de fonte menor por padrão -->
+                                Com Pix
+                            </small>
+                        </p>
+                        <p class="precoAntigo">
+                            R$ 79,90
+                        </p>
+                        <p class="precoCartao">
+                            <strong>
+                                R$74,90
+                            </strong>
+                            <small>
+                                no cartão
+                            </small>
+                        </p>
+                        <button class="botaoComprar">
+                            Comprar
+                        </button>
+                    </article>
+                </li>
+                <li>
+                    <article class="cardProduto">
+                        <p class = "etiquetaDesconto">
+                            <strong>
+                                7%
+                            </strong>
+                            DE DESCONTO
+                        </p>
+                        <img src="assets/melhorProdutoFilamentoBranco.webp" alt="Filamento Branco">
+                        <h2>
+                            Filamento Velvet Branco - 1Kg
+                        </h2>
+                        <p class=precoPix>
+                            <strong>
+                                R$69,90
+                            </strong>
+                            <small> <!-- texto em um tamanho de fonte menor por padrão -->
+                                Com Pix
+                            </small>
+                        </p>
+                        <p class="precoAntigo">
+                            R$ 79,90
+                        </p>
+                        <p class="precoCartao">
+                            <strong>
+                                R$74,90
+                            </strong>
+                            <small>
+                                no cartão
+                            </small>
+                        </p>
+                        <button class="botaoComprar">
+                            <!-- tag button para botao -->
+
+                            Comprar
+                        </button>
+                    </article>
+                </li>
+                <li>
+                    <article class="cardProduto">
+                        <p class = "etiquetaDesconto">
+                            <strong>
+                                7%
+                            </strong>
+                            DE DESCONTO
+                        </p>
+                        <img src="assets/melhorProdutoFilamentoBranco.webp" alt="Filamento Branco">
+                        <h2>
+                            Filamento Velvet Branco - 1Kg
+                        </h2>
+                        <p class=precoPix>
+                            <strong>
+                                R$69,90
+                            </strong>
+                            <small> <!-- texto em um tamanho de fonte menor por padrão -->
+                                Com Pix
+                            </small>
+                        </p>
+                        <p class="precoAntigo">
+                            R$ 79,90
+                        </p>
+                        <p class="precoCartao">
+                            <strong>
+                                R$74,90
+                            </strong>
+                            <small>
+                                no cartão
+                            </small>
+                        </p>
+                        <button class="botaoComprar">
+                            <!-- tag button para botao -->
+                            Comprar
+                        </button>
+                    </article>
+                </li>
+                <li>
+                    <article class="cardProduto">
+                        <p class = "etiquetaDesconto">
+                            <strong>
+                                7%
+                            </strong>
+                            DE DESCONTO
+                        </p>
+                        <img src="assets/melhorProdutoFilamentoBranco.webp" alt="Filamento Branco">
+                        <h2>
+                            Filamento Velvet Branco - 1Kg
+                        </h2>
+                        <p class=precoPix>
+                            <strong>
+                                R$69,90
+                            </strong>
+                            <small> <!-- texto em um tamanho de fonte menor por padrão -->
+                                Com Pix
+                            </small>
+                        </p>
+                        <p class="precoAntigo">
+                            R$ 79,90
+                        </p>
+                        <p class="precoCartao">
+                            <strong>
+                                R$74,90
+                            </strong>
+                            <small>
+                                no cartão
+                            </small>
+                        </p>
+                        <button class="botaoComprar"> 
+                            <!-- tag button para botao -->
+                            Comprar
+                        </button>
+                    </article>
+                </li>
+            </ul>
+        </section>
 
 
-=======
->>>>>>> 1e054a9ed6fafe17cbac164c71bc319dec584cc5
+
+
 
     </main>
 
@@ -124,6 +287,7 @@
 
 
     </footer>
-    
+
 </body>
+
 </html>
