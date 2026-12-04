@@ -127,11 +127,18 @@ body {
     max-width: 1400px;
     margin: 0 auto; /*centraliza os produtos*/
     padding: 40px 25px;
+
     
 }
-.melhoresProdutos h1{
-    font-size: 40px;
-    margin-left: 40px;
+.textoMelhoresProdutos {
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.textoMelhoresProdutos span{
+    color: #7020b8;
 }
 
 
@@ -140,6 +147,7 @@ body {
     list-style: none;
     grid-template-columns: repeat(6, 1fr);
     gap: 25px;
+
 }
 
 .etiquetaDesconto{
@@ -155,7 +163,7 @@ body {
 
 .cardProduto{
     padding: 0 16px 16px;
-    border: 1px solid #750b0bd3;
+    border: 1px solid #000000d3;
     border-radius: 14px;
 }
 
@@ -174,15 +182,68 @@ body {
     font-size: 25px;
     font-weight: bold;
     border-style: white;
+    
+}
+.precoPix{
+    color: #7012cb;
+    font-weight: bold;
+    font-size: 30px;
+    margin: 0;
+}
+
+.precoAntigo{
+    text-decoration: line-through;
+    color: #555555;
+
+}
+
+.precoCartao strong{
+    color: #000000;
+    font-size: 20px;
+}
+
+.precoCartao{
+    color: #555555;
+    font-size: 20px;
 }
 
 .setaCarrosel img{
     width: 80px;
 }
 
+.setaCarroselInvetida img{
+    width: 80px;
+    transform: rotate(180deg);
+}
+
+.setaCarroselInvetida{
+    display: flex;
+    align-items: center;
+}
+
 .setaCarrosel {
     display: flex;
     align-items: center;
-    background-color: #ffffff;
 }
 
+/*========Variedade de Produtos================*/
+
+.listaVariedadeProdutos{
+    border: 1px black;
+    grid-template-columns: repeat(6, 1fr);
+    display: flex;
+    list-style: none;
+
+    gap: 30px;
+
+
+    
+}
+
+.cardVariedadeProdutos{
+    background-color: red;
+    border: 2px black solid;
+    border-radius: 20px;
+    padding: 20px;
+
+}
