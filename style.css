@@ -4,6 +4,10 @@ body {
     font-family: Arial, sans-serif;
 }
 
+html {
+    scroll-behavior: smooth; /*scrollar suavemente quando levar para o id variedade de produtos*/
+}
+
 
 /*============CABECALHO===============*/
 .cabecalhoPrincipal{
@@ -123,13 +127,7 @@ body {
     color: #555555;
 }
 /*========Melhores Produtos================*/
-.melhoresProdutos {
-    max-width: 1400px;
-    margin: 0 auto; /*centraliza os produtos*/
-    padding: 40px 25px;
 
-    
-}
 .textoMelhoresProdutos {
     font-size: 50px;
     display: flex;
@@ -138,7 +136,11 @@ body {
 }
 
 .textoMelhoresProdutos span{
-    color: #7020b8;
+    margin: 0 15px;
+    color: #ffd166;
+    background: linear-gradient(90deg, #7020b8, #4a1480);
+    border-radius: 60px;
+    padding: 10px;
 }
 
 
@@ -151,20 +153,27 @@ body {
 }
 
 .etiquetaDesconto{
-    padding: 5px 10px;
+    padding: 1px 10px;
     background: radial-gradient(circle, #7b42ad, #2f0c41);
     color: white;
     font-size: 13px;
     text-align: center;
     font-weight: bold;
-    border-radius: 3px;
+    border-radius: 3px; 
     
+}
+
+.etiquetaDesconto strong{
+    color: #ffffff;
+    font-size: 18px;
+    margin: 0;
 }
 
 .cardProduto{
     padding: 0 16px 16px;
     border: 1px solid #000000d3;
     border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .cardProduto img {
@@ -227,23 +236,77 @@ body {
 }
 
 /*========Variedade de Produtos================*/
+.variedadeProdutos{
+    margin-top: 100px;
+}
+
+.variedadeProdutos h1{
+    margin: 10 auto;
+    text-align: center;
+    font-size: 50px;
+}
+
+.variedadeProdutos h2{
+    text-align: left;
+    margin-left: 45px;
+    font-size: 40px; 
+    margin-bottom: 0;
+}
 
 .listaVariedadeProdutos{
     border: 1px black;
-    grid-template-columns: repeat(6, 1fr);
-    display: flex;
+    grid-template-columns: repeat(5, 1fr); /*5 cards no grid*/
+    display: grid;
     list-style: none;
 
+    padding: 0px 40px 40px; /* cima | horizontal | baixo */
     gap: 30px;
-
-
-    
 }
 
 .cardVariedadeProdutos{
-    background-color: red;
-    border: 2px black solid;
+    background-color: #f4f0f8;
+    border: 1px #c9a3f0 solid;
     border-radius: 20px;
-    padding: 20px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.cardVariedadeProdutos h3{
+    text-align: center;
+    font-size: 25px;
+    margin: 0;
+}
+.cardVariedadeProdutos p{
+    text-align: left;
+    padding: 10px;
+ 
+}
+
+.cardVariedadeProdutos img { /*faz a imagem nao estourar o card*/
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.precoPixVariedade{
+    color: #7012cb;
+    font-weight: bold;
+    font-size: 30px;
+    margin: 0;
+}
+.botaoComprarVariedade{
+    width: 250px;
+    height: 40px;
+    border-radius: 40px;
+    background-color: #7020b8;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    border-color: #000000;
+    margin-top: 20px;
+    
 
 }
