@@ -6,6 +6,15 @@ body {
 
 html {
     scroll-behavior: smooth; /*scrollar suavemente quando levar para o id variedade de produtos*/
+} /*hovers*/
+
+.botaoComprar:hover,
+.botaoComprarVariedade:hover {
+    background-color: #ffd166;
+    color: #16051f;
+}
+.menuNavegacao a:hover {
+    background-color: #7020b8;
 }
 
 
@@ -50,10 +59,6 @@ html {
     font-weight: 700; /* 700 para negrito */
     padding: 8px 14px; /*espaço entre o texto e a borda do link para aparecer no hover*/
     border-radius: 6px; /*arredonda os cantos do hover */
-}
-
-.menuNavegacao a:hover {
-    background-color: #7020b8;
 }
 
 /*============BANNER===============*/
@@ -164,7 +169,7 @@ html {
 }
 
 .etiquetaDesconto strong{
-    color: #ffffff;
+    color: #ffd166;;
     font-size: 18px;
     margin: 0;
 }
@@ -174,12 +179,15 @@ html {
     border: 1px solid #000000d3;
     border-radius: 14px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    
 }
 
 .cardProduto img {
     width: 100%; /*a imagem ocupara 100% da largura do section */
+    height: auto;
     aspect-ratio: 1 / 1; /*define a altura a partir da largura, formando o quadrado. */
     object-fit: contain; /*a foto aparece inteira sem cortar */
+   
 }
 
 .botaoComprar{
@@ -240,13 +248,13 @@ html {
     margin-top: 100px;
 }
 
-.variedadeProdutos h1{
+.variedadeProdutos h2{
     margin: 10 auto;
     text-align: center;
     font-size: 50px;
 }
 
-.variedadeProdutos h2{
+.variedadeProdutos h3{
     text-align: left;
     margin-left: 45px;
     font-size: 40px; 
@@ -259,7 +267,7 @@ html {
     display: grid;
     list-style: none;
 
-    padding: 0px 40px 40px; /* cima | horizontal | baixo */
+    padding: 0px 100px 40px; /* cima | horizontal | baixo */
     gap: 30px;
 }
 
@@ -274,21 +282,22 @@ html {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
-.cardVariedadeProdutos h3{
+.cardVariedadeProdutos h4{
     text-align: center;
-    font-size: 25px;
+    font-size: 22px;
+    font-weight: 600;
     margin: 0;
 }
 .cardVariedadeProdutos p{
     text-align: left;
     padding: 10px;
- 
 }
 
 .cardVariedadeProdutos img { /*faz a imagem nao estourar o card*/
-    width: 100%;
+    width: 100%; /*a imagem ocupara 100% da largura do section */
     height: auto;
-    border-radius: 10px;
+    aspect-ratio: 1 / 1; /*define a altura a partir da largura, formando o quadrado. */
+    object-fit: contain; /*a foto aparece inteira sem cortar */
 }
 
 .precoPixVariedade{
@@ -307,6 +316,22 @@ html {
     font-weight: bold;
     border-color: #000000;
     margin-top: 20px;
-    
+}
 
+/*=======VARIEDADE DE PRODUTOS PEÇAS===========*/
+
+.variedadeProdutosPecas h3{
+    text-align: left;
+    margin-left: 45px;
+    font-size: 40px; 
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+/*=======FOOTER===========*/
+
+.footer{
+    background-color: #16051f;
+    padding: 150px;
+    
 }
