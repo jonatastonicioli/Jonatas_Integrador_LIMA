@@ -148,6 +148,9 @@ html {
     padding: 10px;
 }
 
+.cardProduto figure {
+    margin: 0;
+}
 
 .listaMelhoresProdutos{
     display: grid;
