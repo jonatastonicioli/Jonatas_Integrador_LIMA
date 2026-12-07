@@ -332,6 +332,82 @@ html {
 
 .footer{
     background-color: #16051f;
-    padding: 150px;
+    padding: 30px;
+    color: white;
+    box-shadow: 0 -4px 20px rgba(112, 32, 184, 0.45);
+
+ 
+}
+
+.cardDoLogo{
+    font-size: 20px;
+}
+
+.cardDoLogo h2{
+    font-family: Times, sans-serif;
+    font-size: 60px;
+    margin-bottom: 0px;
+    margin-top: 20px;
+}
+
+.cardDoLogo p{
+    height: 80px;
+    width: 450px;
+}
+
+.redesSociais{
+    list-style: none;
+    display: flex;
+    gap: 4px;
+    padding: 0;
+}
+
+.redesSociais img{
+    margin: 0px;
+    width: 40px;  
+}
+
+.redesSociais figure {
+    margin: 4px /*tira a margem padrão do figure*/
+}
+
+.listaFooter{
+    grid-template-columns: repeat(4, 1fr); /*2 li*/
+    display: grid;
+    list-style: none;
+    align-items: start;
+    justify-content: space-between;
+
+    padding: 0px 80px 40px; /* cima | horizontal | baixo */
+    gap: 50px;
+    margin: 0;
+  
+}
+
+.cardDoFooter{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    font-size: 18px;
+
+    margin: 0;
+      
+}
+.cardDoFooter strong{
+ color: #ffd166;
+    
+}
+
+.linhaDoFooter{
+    
+    border-top: 1px solid;
+    border-image: linear-gradient(90deg, transparent, #ffd166, transparent) 1;
+}
+
+.letrasMiudas{
+    display: flex;
+    justify-content: space-between;
+
+    padding: 5px 40px;
     
 }
