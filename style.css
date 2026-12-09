@@ -62,7 +62,18 @@ html {
 }
 
 /*============BANNER===============*/
-.banner {
+.bannerInicial {
+    background: radial-gradient(circle, #7020b8, #16051f);
+    
+    color: white;
+    padding: 25px;
+
+    gap: 15px;
+    box-shadow: 0 4px 20px rgb(119, 18, 106);
+
+}
+
+.bannerProdutos {
     background: radial-gradient(circle, #7020b8, #16051f);
     color: white;
     padding: 25px;
