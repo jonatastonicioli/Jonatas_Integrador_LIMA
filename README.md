@@ -46,7 +46,7 @@ O catálogo é dividido em: **Impressoras 3D**, **Peças e reposição**, **Ferr
 ## Tecnologias
 
 - HTML5 semântico
-- CSS3 externo (flexbox e grid), sem CSS dentro do HTML
+- CSS3 externo (flexbox e grid)
 - Google Fonts (Montserrat)
 
 ## Como executar
