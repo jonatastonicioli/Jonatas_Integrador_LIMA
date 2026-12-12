@@ -1,4 +1,6 @@
 /*===*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap');
+
 body {
     margin: 0; /*retira margem do navegador*/
     font-family: Arial, sans-serif;
@@ -64,6 +66,7 @@ html {
 /*============BANNER===============*/
 .bannerInicial {
     background: radial-gradient(circle, #7020b8, #16051f);
+    font-family: 'Montserrat', Arial, sans-serif;
     
     color: white;
     padding: 25px;
@@ -73,9 +76,11 @@ html {
 
 }
 
+
 .bannerProdutos {
-    background: radial-gradient(circle, #7020b8, #16051f);
+    background: radial-gradient(circle, #4a1480, #16051f);
     color: white;
+    font-family: 'Montserrat', Arial, sans-serif;
     padding: 25px;
 
     gap: 15px;
